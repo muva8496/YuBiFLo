@@ -15,6 +15,7 @@ import {
 } from "../services/alacioStorage";
 import WaitlistRequestModal from "./WaitlistRequestModal";
 import AdminDemandRadarModal from "./AdminDemandRadarModal";
+import { YuBiFloMark } from "./YuBiFloLogo";
 
 interface HomeScreenDiamondsProps {
   projectCaseStudy: ProjectCaseStudy;
@@ -73,7 +74,7 @@ export default function HomeScreenDiamonds({
         {/* YUBIFLO NAME IN ROUNDED BOX AT THE TOP */}
         <div className="inline-flex flex-col items-center gap-1.5 px-6 py-3 rounded-2xl bg-black border-2 border-zinc-700 shadow-xl shadow-black/80 mb-6 backdrop-blur-md">
           <div className="flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-white animate-pulse" />
+            <YuBiFloMark size={32} />
             <span className="text-2xl sm:text-3xl font-black text-white tracking-widest font-mono">
               YuBiFLo
             </span>

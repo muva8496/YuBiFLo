@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import type { UserAccount } from "../services/accountManagementService";
 import type { UserProfile } from "../services/authSessionService";
+import { YuBiFloMark } from "./YuBiFloLogo";
 
 interface BusinessChooserModalProps {
   isOpen: boolean;
@@ -83,20 +84,23 @@ export default function BusinessChooserModal({
       <div className="bg-[#F8FBFF] border border-[#C8D9EA] rounded-3xl max-w-2xl w-full shadow-2xl overflow-hidden text-[#0B1B32] my-6">
         {/* Header */}
         <div className="px-6 py-5 bg-white border-b border-[#DCE7F3] flex items-start justify-between gap-4">
-          <div className="space-y-1">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#1A56DB] uppercase tracking-wider">
-              <Building2 size={14} />
-              <span>Managed Businesses</span>
-              {isPlatformOwner && (
-                <span className="text-[#996515] font-semibold">· Site Owner Session</span>
-              )}
+          <div className="flex items-start gap-3">
+            <YuBiFloMark size={38} className="mt-0.5" />
+            <div className="space-y-1">
+              <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#1A56DB] uppercase tracking-wider">
+                <Building2 size={14} />
+                <span>Managed Businesses</span>
+                {isPlatformOwner && (
+                  <span className="text-[#996515] font-semibold">· Site Owner Session</span>
+                )}
+              </div>
+              <h2 className="text-xl sm:text-2xl font-serif font-black text-[#0B1B32] tracking-tight">
+                Choose which business to open
+              </h2>
+              <p className="text-xs text-[#475569]">
+                Signed in as <strong className="text-[#0B1B32]">{user?.email || "owner"}</strong>. Select a workspace below instead of jumping straight into a single dashboard.
+              </p>
             </div>
-            <h2 className="text-xl sm:text-2xl font-serif font-black text-[#0B1B32] tracking-tight">
-              Choose which business to open
-            </h2>
-            <p className="text-xs text-[#475569]">
-              Signed in as <strong className="text-[#0B1B32]">{user?.email || "owner"}</strong>. Select a workspace below instead of jumping straight into a single dashboard.
-            </p>
           </div>
 
           <button

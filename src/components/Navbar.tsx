@@ -23,6 +23,7 @@ import {
   Moon,
   Palette,
 } from "lucide-react";
+import { YuBiFloMark } from "./YuBiFloLogo";
 import { Merchant } from "../types";
 import { AppStorage } from "../services/storage";
 
@@ -96,8 +97,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={() => setActiveTab("dashboard")}
             className="cursor-pointer flex items-center gap-2.5 group"
           >
-            <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-emerald-600 flex items-center justify-center text-white font-black text-sm shadow-md border border-emerald-400/30 group-hover:scale-105 transition-transform">
-              <Flower2 className="w-4 h-4 text-white" />
+            <div className="group-hover:scale-105 transition-transform">
+              <YuBiFloMark size={34} />
             </div>
             <div>
               <div className="flex items-center gap-1.5">

@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { AlacioMasterState } from "../types/alacio";
 import WaveAppsExecutiveDashboard from "./WaveAppsExecutiveDashboard";
+import { YuBiFloLogo } from "./YuBiFloLogo";
 
 interface YuBiFloEnterpriseCommandProps {
   alacioState: AlacioMasterState;
@@ -45,10 +46,10 @@ export default function YuBiFloEnterpriseCommand({
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-3 max-w-3xl">
-            <div className="flex flex-wrap items-center gap-2.5">
-              <span className="w-3 h-3 rounded-full bg-white animate-pulse shadow-md shadow-white/30" />
+            <div className="flex flex-wrap items-center gap-3">
+              <YuBiFloLogo size="sm" variant="light" />
               <div className="px-3 py-1 rounded-full bg-zinc-800 text-white font-mono text-xs font-bold border border-zinc-700 tracking-wider">
-                YUBIFLO &bull; FINANCIAL HEALTH PLATFORM
+                FINANCIAL HEALTH PLATFORM
               </div>
               <span className="text-xs font-mono text-amber-300/90 bg-amber-500/10 px-2.5 py-0.5 rounded border border-amber-500/20">
                 Deterministic Micro-Enterprise Engine

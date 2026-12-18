@@ -10,7 +10,7 @@ import { UserProfile, signOut, signOutAllDevices } from "../services/authSession
 import { UserAccount } from "../services/accountManagementService";
 import { PaymentChannelConfig, PaymentChannelSubType } from "../types/alacio";
 import { getDefaultPaymentChannelsForBlueprint } from "../services/alacioStorage";
-import { YuBiFloMark } from "./YuBiFloLogo";
+import { YuBiFloLogo } from "./YuBiFloLogo";
 import type { DemoPreset } from "../services/dukaDemoSandbox";
 import type { OverdueDebtorAlert } from "../utils/debtScheduleHelper";
 import { formatDebtItemsSummary } from "../utils/debtScheduleHelper";
@@ -188,20 +188,11 @@ export default function SaasAppShell({
 
           <button
             onClick={() => onNavigateTab("dashboard")}
-            className="flex items-center gap-2.5 text-slate-900 font-bold tracking-tight cursor-pointer group"
+            className="flex items-center cursor-pointer group"
+            aria-label="YuBiFLo Dashboard"
           >
-            {/* YUBIFLO FLORAL CASHFLOW MARK */}
-            <div className="group-hover:scale-105 transition-transform">
-              <YuBiFloMark size={32} />
-            </div>
-            <div className="flex flex-col text-left">
-              <span className="font-serif text-lg font-bold text-slate-900 tracking-tight leading-none">
-                YuBiFLo
-              </span>
-              <span className="text-[9px] font-semibold text-amber-700 tracking-wider uppercase font-sans mt-0.5 hidden sm:inline">
-                Your Business Is A Flower
-              </span>
-            </div>
+            <YuBiFloLogo size="sm" variant="dark" className="hidden sm:inline-flex" />
+            <YuBiFloLogo size="sm" variant="dark" iconOnly className="sm:hidden" />
           </button>
         </div>
 

@@ -398,11 +398,11 @@ export default function App() {
   // Sync browser document title based on workspace mode
   useEffect(() => {
     if (isDemoMode) {
-      document.title = "Demo · yubiflo.com";
+      document.title = "Demo · YuBiFLo";
     } else if (currentView === "admin_backend") {
-      document.title = "Platform Telemetry Backend · yubiflo.com";
+      document.title = "Platform Telemetry Backend · YuBiFLo";
     } else {
-      document.title = "yubiflo.com — Your Business Is A Flower";
+      document.title = "YuBiFLo — Your Business Is A Flower";
     }
   }, [isDemoMode, currentView]);
 

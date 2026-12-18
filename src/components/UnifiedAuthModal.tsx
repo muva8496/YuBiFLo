@@ -12,6 +12,7 @@ import {
 import { auth, googleAuthProvider } from "../lib/firebase";
 import { signInWithPopup } from "firebase/auth";
 import { getOrCreateLocalEncryptionSecret } from "../utils/zeroKnowledgeEncryption";
+import { YuBiFloMark } from "./YuBiFloLogo";
 
 interface UnifiedAuthModalProps {
   isOpen: boolean;
@@ -215,9 +216,7 @@ export default function UnifiedAuthModal({
         {/* TOP HEADER */}
         <div className="p-6 pb-4 border-b border-[#18273a] flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-xl bg-blue-600 flex items-center justify-center font-bold text-white font-mono text-sm shadow">
-              Y
-            </div>
+            <YuBiFloMark size={36} />
             <div>
               <h2 className="font-serif font-bold text-base text-white tracking-tight">
                 YuBiFLo
